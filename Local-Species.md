@@ -8,7 +8,18 @@ Ne cherchez plus !  Avec Local Species, prenez en photo les différents espèces
 
 ## Membre de l'équipe
 
+***
+
 * Abdoulaye Djibril Barry
 * Mohamet Amine Ndiaye
 * Rodolphe Maury
 
+## Présentation des membres
+
+***
+
+* **Abdoulaye Djibril Barry :**
+
+* **Mohamet Amine Ndiaye :**
+
+* **Rodolphe Maury :**
