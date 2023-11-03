@@ -39,9 +39,35 @@ Grâce à cette application vous pourrez :
 
 ![Persona1](https://github.com/KuribohAile/projet_platerforme_mobile/blob/main/Persona1prog.PNG)
 
-Personnalité :                                                          Attente :
-Curieuse de nature.                                                     Découvrir et apprendre sur la faune et la flore qui coexistent avec les humains 
-Patient et observatrice.                                                en milieu urbain. 
-Sensible à la préservation de l'environnement.                          Avoir une application intuitive qui lui donne des réponses rapides.
+Biographie :
+34 ans, vit en périphérie de la ville. Malgré le rythme trépidant de la vie urbaine, elle aime prendre le temps de s'arrêter et d'observer les petits détails de la nature qui persistent au milieu du béton. Elle travaille en tant que journaliste pour un magazine local, ce qui lui donne une curiosité innée.
+
+Personnalité :                                                          
+Curieuse de nature.                                                      
+Patient et observatrice.                                                
+Sensible à la préservation de l'environnement.      
+
+Attente :
+Découvrir et apprendre sur la faune et la flore qui coexistent avec les humains en milieu urbain.
+Avoir une application intuitive qui lui donne des réponses rapides.
+
+Frustration :
+La disparité entre la nature et la vie urbaine la dérange.
+Elle est souvent frustrée de voir des espèces sans pouvoir les identifier ou en savoir plus sur elles.
+Elle se sent parfois isolée dans son intérêt pour la nature en milieu urbain.
+
+Objectifs :
+Pouvoir identifier rapidement les espèces rencontrées lors de ses randonnées.
+Conserver un journal de toutes les espèces qu'elle a découvertes.
+Contribuer à une base de données collective pour aider d'autres à en apprendre plus sur la faune et la flore locales.
+
+### Alexis, le parent éducateur
+
+***
+
+
+
+
+                    
 
 
