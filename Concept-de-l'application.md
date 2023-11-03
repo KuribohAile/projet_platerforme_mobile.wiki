@@ -117,6 +117,13 @@ Avoir une application intuitive qui lui donne des réponses rapides.
 * Peut associer tout et n’importe quoi à une plante, même une bouteille
 * Un abonnement coûteux pour avoir un accès premium
 
- 
 
+## Valeur Ajoutée
+
+***
+
+La facilité d'utilisation et la possibilité de connaître immédiatement le nom et des détails sur les espèces photographiées.
+La sensation de contribuer à une cause plus grande en partageant ses découvertes.
+
+L'aspect éducatif de l'application, qui peut être utilisé comme un outil pédagogique en classe. La capacité de suivre les découvertes de ses élèves et d'organiser des sorties éducatives basées sur l'exploration. La mise à jour constante de la base de données qui fournit des informations précises et fiables.
 
