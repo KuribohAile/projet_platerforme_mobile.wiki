@@ -38,3 +38,10 @@ Grâce à cette application vous pourrez :
 ***
 
 ![Persona1](https://github.com/KuribohAile/projet_platerforme_mobile/blob/main/Persona1prog.PNG)
+
+Personnalité :                                                          Attente :
+Curieuse de nature.                                                     Découvrir et apprendre sur la faune et la flore qui coexistent avec les humains 
+Patient et observatrice.                                                en milieu urbain. 
+Sensible à la préservation de l'environnement.                          Avoir une application intuitive qui lui donne des réponses rapides.
+
+
