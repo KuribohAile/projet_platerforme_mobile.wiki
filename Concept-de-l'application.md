@@ -66,6 +66,57 @@ Avoir une application intuitive qui lui donne des réponses rapides.
 
 **Objectifs :** Trouver un moyen interactif d'enseigner la biologie à ses élèves. Encourager ses élèves à explorer et à comprendre le monde qui les entoure. Avoir un outil pour identifier et fournir des informations précises sur différentes espèces.
 
-                    
+## Concurrents
+
+### iNaturalist
+
+***
+
+**Présentation :** C'est l'une des applications les plus populaires dans ce domaine. Elle permet aux utilisateurs de prendre des photos de plantes, d'animaux ou de tout autre organisme et de les partager avec une communauté de scientifiques et de naturalistes, qui peuvent ensuite aider à identifier l'espèce. Les données recueillies aident les chercheurs à mieux comprendre la distribution des espèces dans le monde.
+
+**Avantage :**
+* Possibilité d’identifier une plante en choisissant des images depuis sa galerie.
+* Intégration d'une carte pour visualiser les plantes photographiées.
+* Interface utilisateur claire et facile à naviguer.
+
+**Inconvénient :**
+* Temps de réponse long pour obtenir une identification du nom de la plante de la part de la communauté.
+* Nécessite une connexion internet qui peut être un problème dans des zones éloignées.
+* La précision peut varier, surtout si les photos soumises ne sont pas claires.
+
+
+### Pl@ntNet
+
+***
+
+**Présentation :** Pl@ntNet est une application vous permettant d’identifier les plantes simplement en les photographiant avec votre smartphone. Très utile lorsqu’on n’a pas un botaniste sous la main ! Pl@ntNet, c’est aussi Toutes les plantes que vous photographiez sont collectées et analysées par des scientifiques du monde entier afin de mieux comprendre l’évolution de la biodiversité végétale et de mieux la préserver.
+
+**Avantage :** 
+* Identifier les plantes sans connexion internet en embarquant les données d’identification.
+* Application gratuite avec une grande communauté active.
+* Peut utiliser directement l'appli sans créer un compte, avec des fonctionnalités de base.
+
+**Inconvénient :**
+* Une liste pour découvrir les plantes identifiées et celles non identifiées.
+* Une carte interactive apporterait une meilleure expérience utilisateur.
+
+
+### PictureThis
+
+***
+
+**Présentation :** En plus de l'identification des plantes, PictureThis intègre des éléments sociaux, permettant aux utilisateurs de communiquer entre eux, de poser des questions et de partager des conseils. Elle offre également des recommandations de soins pour les plantes, la rendant utile pour les jardiniers.
+
+**Avantage :** 
+* Prise de photo en 360 degrés pour une meilleure précision d’identification des plantes.
+* Diagnostique une plante avec une simple prise de photo et donne des conseils de traitement.
+* Permet à quiconque de contribuer à des projets scientifiques et de conservation de la flore.
+
+**Inconvénient :**
+* Pas de géolocalisation pour savoir le lieu exact de la prise
+* Peut associer tout et n’importe quoi à une plante, même une bouteille
+* Un abonnement coûteux pour avoir un accès premium
+
+ 
 
 
