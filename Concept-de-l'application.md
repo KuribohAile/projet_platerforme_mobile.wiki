@@ -25,5 +25,14 @@ Les données ainsi collectées pourront aussi aider à la recherche car elles se
 
 ***
 
-Grâce à cette application vous pourrez : * Prendre des photos et directement les intégrer à notre base de donnée
-* eee
+Grâce à cette application vous pourrez : 
+* Prendre des photos et directement les intégrer à la carte de votre ville
+* Voir en temps réel l'évolution de la faune et la flore avec les zones d'apparitions grandissantes ou rétrécissantes selon le nombre de photos prises à tel endroit
+* En apprendre plus sur les espèces qui peuplent votre région avec des fiches descriptives éducatives
+* Consulter votre galerie de photos et ainsi voir toutes vos contributions
+
+## Utilisateurs ciblés
+
+### Clémentine, l'observatrice urbaine
+
+***
