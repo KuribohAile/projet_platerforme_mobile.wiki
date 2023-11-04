@@ -127,3 +127,12 @@ La sensation de contribuer à une cause plus grande en partageant ses découvert
 
 L'aspect éducatif de l'application, qui peut être utilisé comme un outil pédagogique en classe. La capacité de suivre les découvertes de ses élèves et d'organiser des sorties éducatives basées sur l'exploration. La mise à jour constante de la base de données qui fournit des informations précises et fiables.
 
+# Technique  
+
+
+## Croquis
+
+***
+
+Dans cette partie, nous vous proposons quelques illustrations pour vous aider à vous projeter dans la futur app. Ce sont des croquis réalisés par l'équipe représentant certaines fonctionnalités qui seront présentes.
+
