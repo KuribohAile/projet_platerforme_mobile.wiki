@@ -37,7 +37,7 @@ Grâce à cette application vous pourrez :
 
 ***
 
-![Persona1](https://github.com/KuribohAile/projet_platerforme_mobile/blob/main/Persona1prog.PNG)
+![Persona1](https://github.com/KuribohAile/projet_platerforme_mobile/blob/image_wiki/Persona1prog.PNG)
 
 **Biographie :** 34 ans, vit en périphérie de la ville. Malgré le rythme trépidant de la vie urbaine, elle aime prendre le temps de s'arrêter et d'observer les petits détails de la nature qui persistent au milieu du béton. Elle travaille en tant que journaliste pour un magazine local, ce qui lui donne une curiosité innée.
 
@@ -54,7 +54,7 @@ Avoir une application intuitive qui lui donne des réponses rapides.
 
 ***
 
-![Persona2](https://github.com/KuribohAile/projet_platerforme_mobile/blob/main/Persona2prog.PNG)
+![Persona2](https://github.com/KuribohAile/projet_platerforme_mobile/blob/image_wiki/Persona2prog.PNG)
 
 **Biographie :** 40 ans, est père de deux enfants. Il vit à la campagne et profite de chaque occasion pour enseigner à ses enfants sur la nature qui les entoure. Ancien professeur de sciences, il a décidé de se consacrer pleinement à l'éducation de ses enfants à domicile.
 
@@ -136,14 +136,14 @@ L'aspect éducatif de l'application, qui peut être utilisé comme un outil péd
 
 Dans cette partie, nous vous proposons quelques illustrations pour vous aider à vous projeter dans la futur app. Ce sont des croquis réalisés par l'équipe représentant certaines fonctionnalités qui seront présentes. (certaines fonctionnalités présentées ci-dessous sont susceptibles d'être modifiées dans le futur)
 
-![connexion](https://github.com/KuribohAile/projet_platerforme_mobile/blob/main/connexion.png)
+![connexion](https://github.com/KuribohAile/projet_platerforme_mobile/blob/image_wiki/connexion.png)
 
 Sur ce croquis, vous pouvez voir à quoi pourrait ressembler la page de connexion de notre application. Vous aurez la possibilité de vous y connecter via un compte crée à cette effet ou bien grâce à votre compte google. Le but est de faciliter l'accès et de permettre au plus grand nombre de nous rejoindre dans cette expérience !
 
-![inscription](https://github.com/KuribohAile/projet_platerforme_mobile/blob/main/inscription.png)
+![inscription](https://github.com/KuribohAile/projet_platerforme_mobile/blob/image_wiki/inscription.png)
 
 Cela va sans dire, si connexion il y a, inscription il doit y avoir et la voici ! Nous voulons encore une fois quelque chose de simple afin de ne pas décourager le futur utilisateur.
 
-![galerie](https://github.com/KuribohAile/projet_platerforme_mobile/blob/main/galerie.png)
+![galerie](https://github.com/KuribohAile/projet_platerforme_mobile/blob/image_wiki/galerie.png)
 
 La galerie vous permettra à tout instant de revoir les photos que vous avez pris et d'ainsi constater votre participation active à la découverte de la faune et la flore environnante !
