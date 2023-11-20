@@ -11,6 +11,24 @@ Nous avons décidé de laisser de côté cette feature, nous semblant trop contr
 
 [Clémentine](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#cl%C3%A9mentine-lobservatrice-urbaine), notre observatrice urbaine, est quant à elle peu perturbée par ce changement. En effet, elle pourra toujours savoir quelle espèce est ce qu'elle rencontre, même sans fiche descriptive.
 
+## Ajout de la page profil
+
+L'ajout d'une page de profil nous a semblé être une bonne idée pour ajouter des éléments de personnalisation à l'utilisateur. Nous voulons que l'utilisateur se sente encore plus impliquer au travers de l'application.
+Nous pensons aussi à y ajouter des succès ou des badges, mettant en avant des aspects de gamification dans notre appli pour fidéliser nos utilisateurs à participer d'avantage et à se reconnecter régulièrement.
+
+[Alexis](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#alexis-le-parent-%C3%A9ducateur) est satisfait de cet ajout. Il pourra grâce à celui-ci suivre l'utilisation de l'application de ses élèves et suivre leur progression.
+
+[Clémentine](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#cl%C3%A9mentine-lobservatrice-urbaine) est indifférente suite à cet ajout, cela ne la dérange pas d'avoir un profil personnalisable mais elle trouve que les succès et les badges font trop "jeune" pour elle.
+
+## Focalisation sur la détection des plantes ?
+
+Pour ce changement, il est encore matière à débat. En effet, avec notre application, il sera possible de "scanner" les photos afin de déterminer l'appartenance des espèces immortalisées. Il nous faut cependant pour cela un modèle de reconnaissance d'image intégrant à la fois la faune et la flore.
+En séparant dans un premier temps les modèles, nous pourrons nous assurez de leur performance et de leur efficacité.
+
+[Alexis](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#alexis-le-parent-%C3%A9ducateur) est déçu de l'apprendre. Il comptait sur la reconnaissance de toutes les espèces afin de faciliter l'apprentissage de la faune et la flore locales pour ses élèves.
+
+[Clémentine](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#cl%C3%A9mentine-lobservatrice-urbaine) n'est pas ravis de l'apprendre. En effet, elle comptait se servir de cette fonctionnalité afin d'enrichir ses connaissances locales.
+
 
 # Fonctionnalité
 
