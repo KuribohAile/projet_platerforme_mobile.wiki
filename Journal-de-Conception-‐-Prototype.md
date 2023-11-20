@@ -7,8 +7,9 @@ Après de nombreuses réflexions sur notre concept, nous avons décidé d'effect
 
 Nous avons décidé de laisser de côté cette feature, nous semblant trop contraignante pour la bonne réalisation du projet. Nous sommes conscient que cela va impacter négativement les utilisateurs avides de savoir ou les enseignants souhaitant faire découvrir la nature plus en profondeur à ses élèves. 
 
-Alexis, notre parent éducateur est déçu de l'apprendre mais continue à voir le potentiel éducatif dans notre application. Elle sera un super support visuel pour se rendre compte de ce qui nous entoure et des migrations.
-Clémentine, notre observatrice urbaine, est quant à elle peu perturbée par ce changement. En effet, elle pourra toujours savoir quelle espèce est ce qu'elle rencontre, même sans fiche descriptive.
+[Alexis](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#alexis-le-parent-%C3%A9ducateur), notre parent éducateur est déçu de l'apprendre mais continue à voir le potentiel éducatif dans notre application. Elle sera un super support visuel pour se rendre compte de ce qui nous entoure et des migrations.
+
+[Clémentine](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#cl%C3%A9mentine-lobservatrice-urbaine), notre observatrice urbaine, est quant à elle peu perturbée par ce changement. En effet, elle pourra toujours savoir quelle espèce est ce qu'elle rencontre, même sans fiche descriptive.
 
 
 # Fonctionnalité
