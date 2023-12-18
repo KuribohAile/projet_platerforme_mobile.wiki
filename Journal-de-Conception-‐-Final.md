@@ -11,6 +11,45 @@ Clémentine, notre observatrice urbaine, est un peu perturbée par ce choix. Ell
 
 ## Ajout et compréhension de la reconnaissance d'image
 
-Au fil de nos recherches et de nos essais, nous avons pu implémenter de la reconnaissance d'image grâce à l'API de Google. Nous avions cependant rencontrer un soucis lors de son utilisation. En effet, nous ne pouvions détecter qu'un animal est un animal et une plante, une plante.
+Au fil de nos recherches et de nos essais, nous avons pu implémenter de la reconnaissance d'image grâce à l'API de Google. Nous avions cependant rencontrer un soucis lors de son utilisation. En effet, nous ne pouvions détecter qu'un animal est un animal et une plante, une plante. C'est d'ailleurs ce qui nous a poussé à implémenter les commentaires et la validation (présentés au-dessus).
+Mais, lors de notre dernière semaine, nous nous sommes rendus compte de quelque chose. La reconnaissance d'image fonctionne très bien... mais pour les utilisateurs situés aux USA ! Pour ceux en dehors, il faut utiliser un VPN pour changer sa localisation.
+
+Alexis
+
+Clémentine
 
 ## Retour des fiches descriptives
+
+
+
+Alexis
+
+Clémentine
+
+# Fonctionnalité
+
+
+***
+
+## Prendre Photo
+
+## Reconnaissance d'image
+
+## Lister les images de tous les utilisateurs
+
+## Galerie Utilisateur
+
+## Commenter une image
+
+## Valider une image
+
+## S'inscrire
+
+## Se connecter
+
+## Lister les images sur la Map
+
+
+# Test d'utilisabilité
+
+***
