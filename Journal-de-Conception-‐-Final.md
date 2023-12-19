@@ -170,13 +170,13 @@ SUS : 2 / 1 / 2 / 1 / 3 / 1 / 1 / 1 / 2 / 3
 
 Remarques : Le mot de passe n'est pas caché lorsqu'on le rentre, la page d'accueil n'est pas très propre, avoir l'icône photo au milieu de la barre en bas est cool et rapide, il faudrait mettre un message plus explicite si jamais l'utilisateur rentre un mot de passe trop court lors de son inscription.
 
-**Participant 3 : **
+**Participant 3 :**
 
 SUS : 1 / 1 / 3 / 1 / 5 / 1 / 2 / 2 / 2 / 2
 
 Remarques : Il y a quelques soucis de connexion.
 
-**Participant 4 : **
+**Participant 4 :**
 
 SUS : 4 / 2 / 4 / 1 / 2 / 2 / 4 / 3 / 3 / 1
 
