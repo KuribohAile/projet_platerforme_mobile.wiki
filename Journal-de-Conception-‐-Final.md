@@ -153,3 +153,35 @@ Nous avons posé les question suivantes :
 > 8. Ce système est très lourd à utiliser
 > 9. Je me suis senti très en confiance en utilisant ce système
 > 10. J’ai eu besoin d’apprendre beaucoup de choses avant de pouvoir utiliser ce système
+
+Nous avons aussi récolter leur mécontentement et leur idée d'amélioration afin de les comparer entre elles et ainsi savoir ce qu'il revient souvent.
+
+Voici les résultats anonymisés : 
+
+**Participant 1 :** 
+
+SUS : 4 / 2 / 3 / 1 / 3 / 3 / 5 / 1 / 3 / 1
+
+Remarques : Les descriptions des images ne sont pas claires, il faudrait peut-être bouger l'ordre des icones de l'application sur la barre en bas, il faudrait faire en sorte de rendre la page de profil modifiable et personnalisable.
+
+**Participant 2 :**
+
+SUS : 2 / 1 / 2 / 1 / 3 / 1 / 1 / 1 / 2 / 3
+
+Remarques : Le mot de passe n'est pas caché lorsqu'on le rentre, la page d'accueil n'est pas très propre, avoir l'icône photo au milieu de la barre en bas est cool et rapide, il faudrait mettre un message plus explicite si jamais l'utilisateur rentre un mot de passe trop court lors de son inscription.
+
+**Participant 3 : **
+
+SUS : 1 / 1 / 3 / 1 / 5 / 1 / 2 / 2 / 2 / 2
+
+Remarques : Il y a quelques soucis de connexion.
+
+**Participant 4 : **
+
+SUS : 4 / 2 / 4 / 1 / 2 / 2 / 4 / 3 / 3 / 1
+
+Remarques :  Le mot de passe est visible lors de la connexion, il faudrait peut-être cachée la barre d’outil lors de la connexion/inscription.
+
+
+
+
