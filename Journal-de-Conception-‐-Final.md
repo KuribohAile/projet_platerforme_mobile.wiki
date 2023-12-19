@@ -7,24 +7,25 @@ Nous avions rencontrés des difficultés au cours de notre processus de reconnai
 
 [Alexis](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#alexis-le-parent-%C3%A9ducateur), notre parent éducateur, est un peu déçu de ne pas avoir accès à une reconnaissance plus instantanée mais il sait faire preuve d'adaptativité. Il pourra par exemple de faire une sortie où il prend en photo avec ses élèves les espèces qu'ils croisent puis une séance où ils recherchent, commentent et valident tous ensemble les photos qui ont été prises.
 
-Clémentine, notre observatrice urbaine, est un peu perturbée par ce choix. Elle préférerait être un peu seule dans cette démarche de reconnaissance afin de garder ce côté aventurier mais elle comprend que l'entraide peut aussi être une forme d'aventure humaine. 
+[Clémentine](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#cl%C3%A9mentine-lobservatrice-urbaine), notre observatrice urbaine, est un peu perturbée par ce choix. Elle préférerait être un peu seule dans cette démarche de reconnaissance afin de garder ce côté aventurier mais elle comprend que l'entraide peut aussi être une forme d'aventure humaine. 
 
 ## Ajout et compréhension de la reconnaissance d'image
 
 Au fil de nos recherches et de nos essais, nous avons pu implémenter de la reconnaissance d'image grâce à l'API de Google. Nous avions cependant rencontrer un soucis lors de son utilisation. En effet, nous ne pouvions détecter qu'un animal est un animal et une plante, une plante. C'est d'ailleurs ce qui nous a poussé à implémenter les commentaires et la validation (présentés au-dessus).
 Mais, lors de notre dernière semaine, nous nous sommes rendus compte de quelque chose. La reconnaissance d'image fonctionne très bien... mais pour les utilisateurs situés aux USA ! Pour ceux en dehors, il faut utiliser un VPN pour changer sa localisation.
 
-Alexis
+[Alexis](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#alexis-le-parent-%C3%A9ducateur) est mitigé de cette découverte. Il aurait préféré ne pas avoir recours à un VPN pour utiliser à son plein potentiel l'application car s'il veut l'utiliser avec ses élèves, ils vont devoir tous en avoir un pour la sortie ou bien cela peut faire l'objet d'une autre séance avec cette fois un seul appareil possédant un VPN pour faire de la reconnaissance.
 
-Clémentine
+[Clémentine](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#cl%C3%A9mentine-lobservatrice-urbaine) est plutôt satisfaite de cette nouvelle, elle avait peur de devoir attendre à chaque fois des commentaires et des validations pour combler sa soif de connaissance. Avec un simple VPN, elle pourra conserver son indépendance et son esprit aventurière pour la découverte de la nature autour d'elle.
 
 ## Retour des fiches descriptives
 
+Précédemment abandonner faute de liant entre les photos et leur descriptions, l'utilisation de l'API Google
 
 
-Alexis
+[Alexis](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#alexis-le-parent-%C3%A9ducateur)
 
-Clémentine
+[Clémentine](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#cl%C3%A9mentine-lobservatrice-urbaine)
 
 # Fonctionnalité
 
