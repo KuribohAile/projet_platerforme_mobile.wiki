@@ -137,3 +137,19 @@ Nous utilisons les fonctions :
 # Test d'utilisabilité
 
 ***
+
+Dans le cadre d'un cours sur les tests d'utilisabilité, nous avons pu présenté et faire tester notre application (alors encore en état de prototype) pour connaître et prendre en compte leurs avis et ressentis.
+
+Pour ce faire, nous avons utiliser le SUS (System Usability Scale) afin d'avoir le spectre de leur opinion en notant leur ressenti de 1 (pas du tout d'accord) à 5 (tout à fait d'accord).
+Nous avons posé les question suivantes : 
+
+> 1. Je voudrais utiliser ce système fréquemment
+> 2. Ce système est inutilement complexe
+> 3. Ce système est facile à utiliser
+> 4. J’aurais besoin du soutien d’un technicien pour être capable d’utiliser ce système
+> 5. Les différentes fonctionnalités de ce système sont bien intégrées
+> 6. Il y a trop d’incohérences dans ce système
+> 7. La plupart des gens apprendront à utiliser ce système très rapidement
+> 8. Ce système est très lourd à utiliser
+> 9. Je me suis senti très en confiance en utilisant ce système
+> 10. J’ai eu besoin d’apprendre beaucoup de choses avant de pouvoir utiliser ce système
