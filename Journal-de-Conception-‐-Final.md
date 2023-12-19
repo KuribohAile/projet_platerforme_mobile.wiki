@@ -82,15 +82,56 @@ Cette fonctionnalité nous sert à commenter une image afin d'apporter des préc
 Nous utilisons la bibliothèque : 
 * firebase firestore
 
-
+Nous utilisons les fonctions : 
+* DetailScreen()
+* addComment()
+* fetchComments()
+* fetchUsers()
+* PictureRecognitionBasedOnComments()
 
 ## Valider une image
 
+Cette fonctionnalité permet à l'utilisateur d'avoir de la rétroaction de la part d'autres utilisateurs sur ce qu'il a pris en photo et ce qui a été reconnu.
+Nous utilisons la bibliothèques : 
+* firebase firestore
+
+Nous utilisons les fonctions : 
+* HomeScreen()
+* incrementValidationField()
+
 ## S'inscrire
+
+Cette fonctionnalité nous permet de créer un nouveau compte pour notre application.
+Nous utilisons les bibliothèques : 
+* firebase firestore
+* firebase authentification
+
+Nous utilisons les fonctions : 
+* SignUpScreen()
+* register()
+* registerUserInfos()
 
 ## Se connecter
 
+Cette fonctionnalité nous sert à se connecter sur l'application si l'on s'est précédemment inscrit.
+Nous utilisons la bibliothèque : 
+* firebase authentification
+
+Nous utilisons les fonctions : 
+* SignInScreen()
+* login()
+
 ## Lister les images sur la Map
+
+Cette fonctionnalité nous permet d'avoir des pins sur notre map à l'endroit où l'on prend une photo afin d'avoir la localisation des espèces rencontrées, si elles ont bougé ou si elles sont toujours là.
+Nous utilisons les bibliothèques : 
+* firebase firestore
+* google maps
+* navigation compose
+
+Nous utilisons les fonctions : 
+* MapViewScreen()
+* fetchImages()
 
 
 # Test d'utilisabilité
