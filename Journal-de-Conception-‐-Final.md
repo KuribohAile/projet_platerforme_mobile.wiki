@@ -20,12 +20,12 @@ Mais, lors de notre dernière semaine, nous nous sommes rendus compte de quelque
 
 ## Retour des fiches descriptives
 
-Précédemment abandonner faute de liant entre les photos et leur descriptions, l'utilisation de l'API Google
+Précédemment abandonner faute de liant entre les photos et leur descriptions, l'utilisation de l'API Google nous a permis de faire revenir les fiches descriptives. Celle-ci sont accessible avec l'API.
 
 
-[Alexis](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#alexis-le-parent-%C3%A9ducateur)
+[Alexis](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#alexis-le-parent-%C3%A9ducateur) est très content de leur retour. Il va pouvoir les mettre à profit avec ses élèves ou ses enfants pour leur permettre de découvrir la nature autour d'eux.
 
-[Clémentine](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#cl%C3%A9mentine-lobservatrice-urbaine)
+[Clémentine](https://github.com/KuribohAile/projet_platerforme_mobile/wiki/Concept-de-l'application#cl%C3%A9mentine-lobservatrice-urbaine) est ravie de ce retour. Elle va pouvoir continuer d'en apprendre d'avantage sur son environnement et les espèces que le compose. 
 
 # Fonctionnalité
 
@@ -34,13 +34,55 @@ Précédemment abandonner faute de liant entre les photos et leur descriptions, 
 
 ## Prendre Photo
 
+Cette fonctionnalité nous sert à prendre les photos qui seront ensuite ajoutés à la galerie, à la map et utilisés pour la reconnaissance d'image. Pour ce faire nous utilisons les bibliothèques : 
+* firebase storage
+* firebase firestore
+
+Nous utilisons les fonctions :
+* CameraScreen()
+* uploadImage()
+* insertUserPicture()
+
 ## Reconnaissance d'image
+
+Cette fonctionnalité, implémentée grâce à l'API de Google, nous permet de reconnaître les espèces prises en photos et de renseigner l'utilisateur à leur sujet. Nous utilisons la bibliothèque : 
+* mlkit
+
+Nous utilisons les fonctions : 
+* mlkit
 
 ## Lister les images de tous les utilisateurs
 
+Cette fonctionnalité nous sert à recenser les photos prises par les utilisateurs pour en faire une sorte de catalogue consultable.
+Nous utilisons les bibliothèques : 
+* firebase storage
+* firebase firestore
+* Coil
+
+Nous utilisons les fonctions : 
+* HomeScreen()
+* fetchImages()
+* fetchUsers()
+
 ## Galerie Utilisateur
 
+Cette fonctionnalité nous sert comme album où l'utilisateur pourra retrouver toutes les photos qu'il a pris au cours de ses escapades.
+Nous utilisons les bibliothèques : 
+* firebase storage
+* firebase firestore
+* Coil
+
+Nous utilisons les fonctions : 
+* GalleryScreen()
+* fetchImages()
+
 ## Commenter une image
+
+Cette fonctionnalité nous sert à commenter une image afin d'apporter des précisions ou un éclaircissement à propos d'une photo si jamais il y a un doute ou une erreur.
+Nous utilisons la bibliothèque : 
+* firebase firestore
+
+
 
 ## Valider une image
 
